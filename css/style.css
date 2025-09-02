@@ -1,0 +1,66 @@
+/* Resect */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    padding: 50px;
+}
+
+a {
+   text-decoration: none; 
+   display: inline-block;
+   width: 100%;
+}
+
+.ntt {
+   color: #9f3;
+}
+
+.ddd{
+    padding: 0.5rem;
+}
+
+.container {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin: auto;
+    max-width: 50%;
+    border-radius: 5px;
+}
+
+h1 {
+    padding: 1rem ;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li a {
+    background: #666;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    
+}
+
+li {
+    padding: 1rem ;
+    font-size: 1.2rem;
+    width: 100%;
+}
+
+img {
+    border-radius: 50%;
+    height: 4em;
+    width: 6em;
+    padding: 0.1rem ;
+    margin: 0.2rem;
+}
